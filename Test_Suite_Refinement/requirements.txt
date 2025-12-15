@@ -1,0 +1,10 @@
+pydantic
+langchain
+requests
+faiss-cpu
+langchain_openai
+python-dotenv
+pandas
+scikit-learn
+langchain_community
+openpyxl
